@@ -1,0 +1,11 @@
+{
+  "name": "utility-ai-notes-platform-cli",
+  "version": "1.0.0",
+  "bin": {
+    "utility": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  }
+}
